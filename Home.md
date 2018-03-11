@@ -19,10 +19,11 @@ For more info : https://laravel.com/docs/5.6/queues#supervisor-configuration
 -	A super admin will be created for the first time with the following credentials:
 	* Email: admin@admin.com
 	* Password: admin
--	To start feeding the database
+-	To start feeding the database: 
 1. Register the users first
 2. Add the Halls / Offices devices
 3. Then feed the database with schedule data
+
 -	Any Hall/User delete will result in deletion of any associated lectures.
 -	Feeding the database with new schedule will result in resetting the lectures table.
 -	The instructor may not have an office device.
